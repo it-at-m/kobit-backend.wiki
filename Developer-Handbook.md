@@ -2,11 +2,13 @@
 
 This manual is intended for programmers wishing to customize or extend KoBIT. Programmers wishing to extend or customize KoBIT are expected to know and understand the Java Springboot framework as well as object oriented design principles.
 
-### System Requirements
+### Requirements
+
+#### System Requirements
 
 A developer PC with at least 16GB RAM (recommended 32GB RAM)
 
-### Developer Requirements
+#### Developer Requirements
 
 IDE IntelliJ or VSCode IDE
 
@@ -15,3 +17,5 @@ Java Version JDK: 11.0.10
 Springboot Version: 2.7.5
 
 Maven Apache Version: 3.8.1
+
+### Requirements Installation
