@@ -1,1 +1,1 @@
-The full documentation for the frontend and backend is found in the [kobit-frontend repository](https://github.com/it-at-m/kobit-frontend/wiki/Home) in the Developer Handbook.
+Welcome to the KoBIT backend documentation wiki. Here you will be able to find the Developer Handbook which includes a step by step installation manual to get started with VueJs and the project's dependencies.
