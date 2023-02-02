@@ -1,4 +1,4 @@
-#### Branching Rules
+### Branching Rules
 
 **master is the main branch**
 * No one is allowed to push on it
@@ -21,7 +21,7 @@ after completion the branches are merged with a MR to the master
 * hotfix branches follow the same naming scheme as feature and bug branches
 
 
-#### Merge Rules
+### Merge Rules
 
 Code review by at least 1 other developer
 Successful tests
