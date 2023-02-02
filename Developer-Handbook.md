@@ -24,7 +24,7 @@ Maven Apache Version: 3.8.1
 
 Set the environment variables for `MAVEN_HOME` to `C:\Program Files\apache-maven-3.8.1`
 
-### Java JDK Installation
+#### Java JDK Installation
 
 Java Version JDK 11.0.10 can be downloaded from the Oracle website https://jdk.java.net/java-se-ri/11
 
