@@ -18,4 +18,8 @@ Springboot Version: 2.7.5
 
 Maven Apache Version: 3.8.1
 
-### Requirements Installation
+### Installation
+
+#### Maven Installation
+
+Set the environment variables for MAVEN_HOME to C:\Program Files\apache-maven-3.8.1
