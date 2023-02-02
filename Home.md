@@ -6,6 +6,6 @@ The frontend documentation can be found in the [frontend repository](https://git
 
 ### Distribution of Gitlab Repositories
 
-The backend repository can be found at [kobit-backend](https://github.com/it-at-m/kobit-backend/wiki/Home)
+The backend repository can be found at [kobit-backend](https://github.com/it-at-m/kobit-backend/wiki/Home).
 
-The frontend repository can be found at [kobit-frontend](https://github.com/it-at-m/kobit-frontend/wiki/Home)
+The frontend repository can be found at [kobit-frontend](https://github.com/it-at-m/kobit-frontend/wiki/Home).
