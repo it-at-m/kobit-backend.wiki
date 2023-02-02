@@ -30,7 +30,7 @@ Java Version JDK 11.0.10 can be downloaded from the Oracle website https://jdk.j
 
 Then set the environment variables for `JAVA_HOME` to `C:\Program Files\Java\jdk-11`
 
-### Backend SpringBoot Kickstarter
+#### Backend SpringBoot Kickstarter
 
 To start in the local environment, in the IDE change the configuration at VM-Options:
 
