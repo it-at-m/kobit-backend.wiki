@@ -10,8 +10,8 @@ A developer PC with at least 16GB RAM (recommended 32GB RAM)
 
 IDE IntelliJ or VSCode IDE
 
-NPM Version: 8.15.0
+Java Version JDK: 11.0.10
 
-Vue.js Version: ^2.6.11
+Springboot Version: 2.7.5
 
-Vuetify Version: ^2.2.25
+Maven Apache Version: 3.8.1
