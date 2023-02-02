@@ -40,8 +40,6 @@ or with the following command:
 
 `mvn clean spring-boot:run -``Dspring-boot.run``.jvmArguments="-Dspring.profiles.active=local,no-security"`
 
----
-
 Open with: http://localhost:39146/
 
 Swagger: http://localhost:39146/swagger-ui.html
