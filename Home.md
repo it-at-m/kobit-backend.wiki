@@ -1,6 +1,10 @@
 ### Introduction
 
-Welcome to the KoBIT backend documentation wiki. Here you will be able to find the Developer Handbook which includes a step by step installation manual to get started with Springboot and the project's dependencies.
+Welcome to the KoBIT backend documentation wiki. This manual is intended for programmers wishing to customize or extend KoBIT. Programmers wishing to extend or customize KoBIT are expected to know and understand the Java Springboot framework as well as object oriented design principles.
+
+
+Here you will be able to find the Developer Handbook which includes a step by step installation manual to get started with Springboot and the project's dependencies.
+
 
 The frontend documentation can be found in the [frontend repository](https://github.com/it-at-m/kobit-frontend/wiki/Home).
 
