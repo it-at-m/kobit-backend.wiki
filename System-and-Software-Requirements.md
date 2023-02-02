@@ -1,10 +1,8 @@
-### Requirements
-
-#### System Requirements
+### System Requirements
 
 A developer PC with at least 16GB RAM (recommended 32GB RAM)
 
-#### Developer Requirements
+### Developer Requirements
 
 IDE IntelliJ or VSCode IDE
 
