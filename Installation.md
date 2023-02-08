@@ -36,7 +36,7 @@ Add the Spring profile `-Dspring.profiles.active=local` with Modify Options and 
 
 Set the working directory to the entire backend: `C:\user\your_username\projects\kobit\kobit-backend`
 
-Finally add the following Enviornment variables:
+Finally add the following environment variables:
 
 `CLIENT_ID=YOUR_SSO_CLIENT_ID;`
 
