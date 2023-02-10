@@ -4,6 +4,8 @@ Set the environment variables for `MAVEN_HOME` to `C:\Program Files\apache-maven
 
 ![image](https://user-images.githubusercontent.com/53316058/216994010-ddb302b9-697d-49d0-bec9-c4429167d9a6.png)
 
+Go into the root part of the project and install the dependencies via `mvn install`.
+
 ### Java JDK Installation
 
 Java Version JDK 11.0.10 can be downloaded from the Oracle website https://jdk.java.net/java-se-ri/11
