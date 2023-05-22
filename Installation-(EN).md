@@ -40,7 +40,8 @@ Set the working directory to the entire backend: `C:\user\your_username\projects
 
 Finally add the following environment variables:
 
-For SSO: 
+For SSO:
+
 `CLIENT_ID=YOUR_SSO_CLIENT_ID;`
 
 `KEY_URI=YOUR_SSO_KEY_URI;`
@@ -62,6 +63,7 @@ For AWS S3 Bucket:
 `AWS_S3_HOSTNAME=YOUR_AWS_S3_HOSTNAME;`
 
 For E-Mail:
+
 `NO_REPLY_MAIL=YOUR_NO_REPLY_EMAIL;`
 
 `SMTP_HOST=udn;`
