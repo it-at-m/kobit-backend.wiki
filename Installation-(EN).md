@@ -40,16 +40,28 @@ Set the working directory to the entire backend: `C:\user\your_username\projects
 
 Finally add the following environment variables:
 
+For SSO: 
 `CLIENT_ID=YOUR_SSO_CLIENT_ID;`
-
-`DATABASE_ADDRESS=YOUR_LOCALHOST_DATABASE_ADDRESS;`
-
-`DATABASE_PASSWORD=YOUR_LOCAL_DATABASE_PASSWORD;`
-
-`DATABASE_USERNAME=YOUR_LOCAL_DATABASE_USERNAME;`
 
 `KEY_URI=YOUR_SSO_KEY_URI;`
 
+For Database:
+
+`DATABASE_ADDRESS=YOUR_DATABASE_ADDRESS;`
+
+`DATABASE_USERNAME=YOUR_DATABASE_USERNAME;`
+
+For AWS S3 Bucket:
+
+`AWS_S3_BUCKET_NAME=YOUR_AWS_S3_BUCKET_NAME;`
+
+`AWS_S3_ACCESS_KEY=YOUR_AWS_S3_ACCESS_KEY;`
+
+`AWS_S3_SECRET_KEY=YOUR_AWS_S3_SECRET_KEY;`
+
+`AWS_S3_HOSTNAME=YOUR_AWS_S3_HOSTNAME;`
+
+For E-Mail:
 `NO_REPLY_MAIL=YOUR_NO_REPLY_EMAIL;`
 
 `SMTP_HOST=udn;`
@@ -70,29 +82,4 @@ or with the following command:
 
 Open with: http://localhost:39146/
 
-Swagger: http://localhost:39146/swagger-ui.html
-
-**Required controllers:**
-CrudController.java
-DownloadController.java
-FaqController.java
-GlossaryController
-PartnerController
-SupportOffersController
-TrainingController
-TreeController
-UtilController
-Benötigte Objekte:
-Konfliktberatungsstellen
-Ansprechpartner (von den jeweiligen Stellen)
-Faq
-TreeQuestion
-TreeAnswer
-Competence
-CompetenceField
-TreeEnd
-Link
-Contact
-Department
-SupportOffer
-Email
+Swagger: http://localhost:8080/swagger-ui.html
