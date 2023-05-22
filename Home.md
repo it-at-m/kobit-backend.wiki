@@ -22,8 +22,7 @@ The frontend repository can be found at [kobit-frontend](https://github.com/it-a
 
 <img src="https://user-images.githubusercontent.com/53316058/216995779-d246b9ee-69f7-4caf-950e-4de3773b8b3d.PNG" width="150" align="right">
 
-Willkommen im KoBIT Backend Dokumentations-Wiki. Dieses Handbuch ist für Programmierer gedacht, die das KoBIT Backend anpassen oder erweitern wollen. Von Programmierern, die das KoBIT Backend erweitern oder anpassen wollen, es wird erwartet, dass sie das Java Springboot-Framework sowie objektorientierte Designprinzipien kennen und verstehen.
-
+Herzlich willkommen im KoBIT Backend Dokumentations-Wiki. Dieses Handbuch richtet sich an Programmierer, die das KoBIT Backend anpassen oder erweitern möchten. Es wird vorausgesetzt, dass diese mit dem Java Spring Boot Framework und objektorientierten Designprinzipien vertraut sind und diese verstehen.
 
 Hier finden Sie das Entwicklerhandbuch, das eine Schritt-für-Schritt-Installationsanleitung für den Einstieg in Springboot und die Abhängigkeiten des Projekts enthält.
 
